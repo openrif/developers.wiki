@@ -1,0 +1,2 @@
+Welcome to the core developer wiki. This wiki is only editable by core developers (the dev-team) but publicly visible.
+
