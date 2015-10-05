@@ -7,10 +7,10 @@ A getting started guide for developers and contributors.
 toc::[]
 
 == The "developer repository"
-The http://github.com/vivo-isf/vivo-isf-dev repository is similar to the "community repository" located at http://github.com/vivo-isf/vivo-isf However, this repository is restricted to @vivo-isf/dev-team and is oriented towards overal oproject managment and core developer activities that are not repository specific.
+The http://github.com/vivo-isf/vivo-isf-dev repository is similar to the "community repository" located at http://github.com/vivo-isf/vivo-isf However, this repository is restricted to https://github.com/orgs/vivo-isf/teams/dev-team[@vivo-isf/dev-team] and is oriented towards overal oproject managment and core developer activities that are not repository specific.
 
 == Issue tracker
-The issue tracker in this repository will be used for overall project management activities. The @vivo-isf/dev-team has full access to the issue tracker but other GitHub users can still open and comment on issues. Setting labels, closing, etc. is only allowed by the dev-team.
+The issue tracker in this repository will be used for overall project management activities. The https://github.com/orgs/vivo-isf/teams/dev-team[@vivo-isf/dev-team] has full access to the issue tracker but other GitHub users can still open and comment on issues. Setting labels, closing, etc. is only allowed by the dev-team.
 
 The labels in the tracker are created to support project managment, meetings, etc. They are not intended to be the ususal bug related labels. The following table defines the current labels, and how to best use them.
 
