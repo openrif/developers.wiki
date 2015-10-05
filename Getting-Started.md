@@ -1,1 +1,0 @@
-A getting started guide for developers and contributors. 
