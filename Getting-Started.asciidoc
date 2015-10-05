@@ -6,15 +6,8 @@ A getting started guide for developers and contributors.
 :toc: macro
 toc::[]
 
-== Resources
-
-
-
-Developer mailing list at :TODO::
-This mailing list is intended for the core develpers. Membership is by by invitation only. 
-Community mailing list at https://goo.gl/mXrbma::
-This mailing list is intended for the larger community. Anyone can request to join this list.
-
+== The "developer repository"
+The http://github.com/vivo-isf/vivo-isf-dev repository is similar to the "community repository" located at http://github.com/vivo-isf/vivo-isf However, this repository is restricted to @vivo-isf/dev-team and is oriented towards overal oproject managment and core developer activities that are not repository specific.
 
 == Issue tracker
 The issue tracker in this repository will be used for overall project management activities. The @vivo-isf/dev-team has full access to the issue tracker but other GitHub users can still open and comment on issues. Setting labels, closing, etc. is only allowed by the dev-team.
@@ -50,17 +43,40 @@ The labels in the tracker are created to support project managment, meetings, et
 |imporovement-needed
 |There is somethihng about the issue that is not clear and needs improvement.
 
-
-
-
 |===
 
 
 
 
 == Mailing Lists
+Developer mailing list at :TODO::
+This mailing list is intended for the core develpers. Membership is by by invitation only. 
+Community mailing list at https://goo.gl/mXrbma::
+This mailing list is intended for the larger community. Anyone can request to join this list.
 
 
 
 == Calendar and Meetings
+
+There is a single Google Calendar for the organization. Members of the dev-team should have full access to add and change meetings on this calendar.
+
+http://calendar.vivo-isf.org or http://cal.vivo-isf.org
+
+
+== Documentation
+
+There are two options. 
+
+We use Google Docs for documents that need heavy collaboration, easier drafting, etc. These docs can be reached at http://docs.vivo-isf.org The readme at the root directory will be created/updated to help understand how to use this area.
+
+For more stable documentation, and for GitHub repository specific documentation, we will use the GitHub wikis. This wiki is an example of this and the pages are written with the asciidoc format. GitHub allows many wiki formats (each page can be in a specific format) but AsciiDoc has some nice features. See following resources for working with the AsciiDoc format:
+
+* http://asciidoctor.org/docs/#write-with-asciidoctor
+* http://asciidoctor.org/docs/editing-asciidoc-with-live-preview/  
+** Give AsciiDocFX a try. Download it from https://github.com/asciidocfx/AsciidocFX/releases  (use the ones with JRE, and see the readme on the front page) 
+
+
+== Resources
+
+/TODO add developer related resources here
 
