@@ -1,8 +1,16 @@
 :toc: macro
 toc::[]
 
+
 == The "developer repository"
 The http://github.com/vivo-isf/vivo-isf-dev repository is similar to the "community repository" located at http://github.com/vivo-isf/vivo-isf However, this repository is restricted to https://github.com/orgs/vivo-isf/teams/dev-team[@vivo-isf/dev-team] and is oriented towards overal oproject managment and core developer activities that are not repository specific.
+
+The goal for this repository is:
+* Developer documentation. The documentation will be created by the dev-team for the dev-team, and other external developers. The documentation should:
+** Describe the tools, workflows, rules, styles, etc. that all developers and contributers should follow.
+* Project management
+* Preparing for and documenting meetings, votes, etc. in the form of individual issues. See labels below.
+* ?
 
 == Issue tracker
 The issue tracker in this repository will be used for overall project management activities. The https://github.com/orgs/vivo-isf/teams/dev-team[@vivo-isf/dev-team] has full access to the issue tracker but other GitHub users can still open and comment on issues. Setting labels, closing, etc. is only allowed by the dev-team.
