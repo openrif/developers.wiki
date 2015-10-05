@@ -1,8 +1,3 @@
-= Getting Started for Developers
-
-[.lead]
-A getting started guide for developers and contributors. 
-
 :toc: macro
 toc::[]
 
