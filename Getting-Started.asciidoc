@@ -3,7 +3,8 @@
 [.lead]
 A getting started guide for developers and contributors. 
 
-:toc:
+:toc: macro
+toc::[]
 
 == Resources
 
