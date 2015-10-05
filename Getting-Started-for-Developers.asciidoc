@@ -6,6 +6,7 @@ toc::[]
 The http://github.com/vivo-isf/vivo-isf-dev repository is similar to the "community repository" located at http://github.com/vivo-isf/vivo-isf However, this repository is restricted to https://github.com/orgs/vivo-isf/teams/dev-team[@vivo-isf/dev-team] and is oriented towards overal oproject managment and core developer activities that are not repository specific.
 
 The goal for this repository is:
+
 * Developer documentation. The documentation will be created by the dev-team for the dev-team, and other external developers. The documentation should:
 ** Describe the tools, workflows, rules, styles, etc. that all developers and contributers should follow.
 * Project management
