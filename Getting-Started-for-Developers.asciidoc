@@ -24,16 +24,16 @@ The labels in the tracker are created to support project managment, meetings, et
 | Usage
 
 |no label
-|This is an issue that hasn't be triaged yet. It could have been created by anyone. Only dev-team members are able to add and change labels.
+|This is an issue that hasn't been triaged yet. It could have been created by anyone. Only dev-team members are able to add and change labels.
 
 |agenda
 |The issue can be an agenda item for a future meeting. During most meetings we should have an "Agenda" issue for each topic. During the meeting notes and comments are taken in the issue. Also, anyone can add comments to these issues before the meeting.
 
 |next meeting
-|An agenda labeled issue that should be discussed during the next meeting. This issue should be in good shape for the meeting (the problem is clear, and concerns are documented, a vote is finished, etc.) so that productive discussions and/or final decisions can be made. 
+|An agenda-labeled issue that should be discussed during the next meeting. This issue should be in good shape for the meeting (the problem is clear, and concerns are documented, a vote is finished, etc.) so that productive discussions and/or final decisions can be made. 
 
 |tabled
-|To mark an issue as tabled for now without having to close it. The issue is still open, comments can be added, etc. but the issue should not take any significant resources. During meetins, working sessions, etc. various issues come up and they should be captured as issues but mark them as "tabled" if needed. This helps others know which issuses should not be brought up during time sensitive meetings and work sessions.
+|To mark an issue as tabled for now without having to close it. The issue is still open, comments can be added, etc. but the issue should not take any significant resources. During meetins, working sessions, etc. various issues come up and they should be captured as issues but mark them as "tabled" if needed. This helps others know which issuses should not be brought up during time-sensitive meetings and work sessions.
 
 |proposal needed
 |The issue needs some proposals as opposed to further discussion. This doesn't mean that discussions are not allowed. It only means that there is enough information available and we are ready to consider some proposals.
@@ -45,7 +45,7 @@ The labels in the tracker are created to support project managment, meetings, et
 |dev-team members need to vote. Either +1, -1, 0, obstain, or vote given to X person and then that person can vote +2, -2, etc. A clear vote with one of those options is needed. In a new paragraph you can add any further comments regarding your vote, or the issue in genearl. For example, someone can vote +1 but go on on the following paragraph to describe their concerns.
 
 |improvement needed
-|There is somethihng about the issue that is not clear and needs improvement.
+|There is something about the issue that is not clear and needs improvement.
 
 |FAQ
 |A developer frequently asked question.
